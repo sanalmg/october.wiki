@@ -2,7 +2,6 @@
 
 October is a clean bootstrap portfolio template. Feel free to download and use it for personal or commercial purpose. 
 
-### Live Preview
 [Live Preview](http://www.sanalmg.com/showcase/october)
 
 ### Tools Used
